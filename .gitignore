@@ -1,0 +1,81 @@
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# ==========================================
+# Julia
+# ==========================================
+
+# Julia compiled cache
+.julia/
+
+# Julia history
+*.jl.cov
+*.jl.mem
+
+# ==========================================
+# Model Weights
+# ==========================================
+
+# Ignore all BSON model checkpoints
+# weights_*.bson
+# *.bson
+
+# If you want to keep tbnn.bson, uncomment below
+#!tbnn.bson
+
+# ==========================================
+# Data
+# ==========================================
+
+# Ignore raw datasets
+# data/raw/
+
+# Keep folder structure
+!data/
+!data/raw/.gitkeep
+
+# ==========================================
+# Logs
+# ==========================================
+
+*.log
+
+# ==========================================
+# OS Files
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# VS Code
+# ==========================================
+
+.vscode/
+
+# ==========================================
+# Temporary files
+# ==========================================
+
+*.tmp
+*.temp
+*.swp
+*.bak
